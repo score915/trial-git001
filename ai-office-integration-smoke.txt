@@ -1,0 +1,1 @@
+AI Office GitHub integration smoke test. This file contains synthetic test data only.
